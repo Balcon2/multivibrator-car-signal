@@ -1,0 +1,12 @@
+(kicad_sch (version 20240702) (generator "protoflow_schematic_v2")
+  (uuid "308c52c6-38d2-46cb-bc31-912e3a1af9cd")
+  (paper "A4")
+  (title_block
+    (title "multivibrator-car-signal")
+    (rev "1.0")
+    (company "Protoflow")
+  )
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)
